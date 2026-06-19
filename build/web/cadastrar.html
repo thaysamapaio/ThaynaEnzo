@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <title>Ayzen — Cadastro</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/style.css">
+        <script src="javascript/funcao.js"></script>
+    </head>
+    <body class="pagina-formulario">
+        <div class="card-formulario largo">
+            <h2>Faça seu Cadastro!</h2>
+            <form action="Cadastrar" method="POST">
+
+                <div class="container-horizontal">
+                    <div class="grupo-input">
+                        <label for="codigo">Código</label>
+                        <input type="number" name="codigo" placeholder="Auto" id="idcodigo">
+                    </div>
+                    <div class="grupo-input">
+                        <label for="nome">Nome</label>
+                        <input type="text" name="nome" placeholder="Nome completo" id="idnome">
+                    </div>
+                </div>
+
+                <div class="container-horizontal">
+                    <div class="grupo-input">
+                        <label for="usuario">Usuário</label>
+                        <input type="text" name="login" placeholder="Usuário" id="idlogin" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="senha">Senha</label>
+                        <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+                    </div>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="cep">CEP</label>
+                    <input type="text" name="cep" id="idcep" placeholder="00000-000" maxlength="9" required onblur="buscarCEP()">
+                </div>
+
+                <div class="container-horizontal">
+                    <div class="grupo-input">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" name="cidade" placeholder="Cidade" id="idcidade" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="bairro">Bairro</label>
+                        <input type="text" name="bairro" placeholder="Bairro" id="idbairro" required>
+                    </div>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="rua">Rua</label>
+                    <input type="text" name="rua" placeholder="Rua" id="idrua" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="numero">Número</label>
+                    <input type="text" name="numero" placeholder="Número" id="idnumero" required>
+                </div>
+
+                <input type="submit" value="Cadastrar" class="botao-enviar">
+            </form>
+        </div>
+    </body>
+</html>
